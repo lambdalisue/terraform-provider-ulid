@@ -4,7 +4,7 @@ go 1.25.1
 
 require (
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.39.0
-	github.com/oklog/ulid/v2 v2.1.1
+	github.com/oklog/ulid/v2 v2.1.2
 )
 
 require (
